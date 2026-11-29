@@ -1,5 +1,5 @@
 # Hey, I'm Shashank Suggala 👋
-### Full-Stack Engineer · Co-founder & CTO @ YUGA · Builder
+### Full-Stack Engineer · Hepling Build @ YUGA · Builder
 
 > *"Don't just build features. Build moats."*
 
